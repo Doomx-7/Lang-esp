@@ -3,7 +3,7 @@
     "code": "es",
     "name": "Espa\u00f1ol",
     "englishName": "Spanish",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "dir": "ltr"
   },
   "keys": {
@@ -34,8 +34,6 @@
     "rename": "Renombrar",
     "searchChat": "Buscar chat",
     "pinChat": "Fijar chat",
-    "welcome": "Hola {name}",
-    "welcomeSub": "\u00bfListo para tu sesi\u00f3n de estudio?",
     "send": "Enviar",
     "settings": "Configuraci\u00f3n",
     "general": "General",
@@ -84,7 +82,6 @@
     "datacontrol": "Control de datos",
     "searchchat": "Buscar chat",
     "pinchat": "Fijar chat",
-    "welcomesub": "\u00bfListo para tu sesi\u00f3n de estudio?",
     "deleteaccount": "Eliminar cuenta",
     "clearhistory": "Borrar historial de chats",
     "archivedchats": "Chats archivados",
@@ -603,7 +600,7 @@
     "Grid & Axes: ON": "Rejilla y ejes: S\u00cd",
     "Group": "Agrupar",
     "Hear AI's responses": "Escuchar las respuestas de la IA",
-    "Hi Siddiq": "Hola {name}",
+    "Hi Siddiq": "Hola, {name}",
     "Hide": "Ocultar",
     "House": "Casa",
     "Human": "Humano",
@@ -1454,7 +1451,6 @@
     "Hi friend": "Hola, amigo",
     "What's up": "\u00bfQu\u00e9 tal?",
     "Good to see you": "Qu\u00e9 bueno verte",
-    "siddiq": "{name}",
     "Greetings": "Saludos",
     "Iam henta ready to assist": "Soy Henta, listo para ayudarte",
     "Ready to crush today's goals? \ud83d\udd25": "\u00bfListo para arrasar con las metas de hoy? \ud83d\udd25",
@@ -1552,7 +1548,16 @@
     "From confusion to clarity - let's go!": "De la confusi\u00f3n a la claridad - \u00a1vamos!",
     "What's the first puzzle of the day?": "\u00bfCu\u00e1l es el primer acertijo del d\u00eda?",
     "I'm your shortcut to deep knowledge.\ud83d\ude1c": "Soy tu atajo al conocimiento profundo.\ud83d\ude1c",
-    "Let's light up those neurons. \ud83e\udde0": "Encendamos esas neuronas. \ud83e\udde0"
+    "Let's light up those neurons. \ud83e\udde0": "Encendamos esas neuronas. \ud83e\udde0",
+    "Hi {name}": "Hola, {name}",
+    "Hello {name}": "Hola, {name}",
+    "Hey {name}": "Hey, {name}",
+    "Welcome back, {name}": "Bienvenido de nuevo, {name}",
+    "Good to see you, {name}": "Qu\u00e9 bueno verte, {name}",
+    "Friend": "Amigo",
+    "Sensitive name content is not allowed.": "No se permite contenido sensible en el nombre.",
+    "Symbols and special characters are not allowed. Use letters and numbers only.": "No se permiten s\u00edmbolos ni caracteres especiales. Usa solo letras y n\u00fameros.",
+    "Name must be 2 to 28 characters and include at least one letter.": "El nombre debe tener entre 2 y 28 caracteres e incluir al menos una letra."
   },
   "patterns": [
     {
@@ -1786,6 +1791,22 @@
     {
       "match": "^WebGL\\s*[\u00b7\u2022]\\s*(\\d+)\\s*objs?$",
       "replace": "WebGL \u00b7 $1 obj"
+    },
+    {
+      "match": "^Hi,?\\s+([A-Za-z0-9 ]+)$",
+      "replace": "Hola, $1"
+    },
+    {
+      "match": "^Hello,?\\s+([A-Za-z0-9 ]+)$",
+      "replace": "Hola, $1"
+    },
+    {
+      "match": "^Hey,?\\s+([A-Za-z0-9 ]+)$",
+      "replace": "Hey, $1"
+    },
+    {
+      "match": "^Welcome back,?\\s+([A-Za-z0-9 ]+)$",
+      "replace": "Bienvenido de nuevo, $1"
     }
   ]
 }

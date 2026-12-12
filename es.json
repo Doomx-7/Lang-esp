@@ -3,7 +3,7 @@
     "code": "es",
     "name": "Espa\u00f1ol",
     "englishName": "Spanish",
-    "version": "1.4.2",
+    "version": "1.4.3",
     "dir": "ltr"
   },
   "keys": {
@@ -89,7 +89,7 @@
     "signout": "Cerrar sesi\u00f3n"
   },
   "phrases": {
-        "This browser does not expose OS notifications. NEXA will deliver alerts using smooth in-app banners instead.": "Este navegador no admite notificaciones del sistema. NEXA mostrar\u00e1 alertas suaves dentro de la app.",
+    "This browser does not expose OS notifications. NEXA will deliver alerts using smooth in-app banners instead.": "Este navegador no admite notificaciones del sistema. NEXA mostrar\u00e1 alertas suaves dentro de la app.",
     "Privacy Notice": "Aviso de privacidad",
     "uses this info strictly to personalize your AI responses.": "usa esta informaci\u00f3n estrictamente para personalizar tus respuestas de IA.",
     "Please do not enter passwords, government IDs, or banking details.": "No ingreses contrase\u00f1as, documentos oficiales ni datos bancarios.",
@@ -1572,6 +1572,22 @@
   },
   "patterns": [
     {
+      "match": "^Next\\s*\\((\\d+s)\\)$",
+      "replace": "Siguiente ($1)"
+    },
+    {
+      "match": "^Continue\\s*\\((\\d+s)\\)$",
+      "replace": "Continuar ($1)"
+    },
+    {
+      "match": "^Launch NEXA\\s*\\((\\d+s)\\)$",
+      "replace": "Iniciar NEXA ($1)"
+    },
+    {
+      "match": "^Please take a moment to read\\s*\\((\\d+s)\\)$",
+      "replace": "T\u00f3mate un momento para leer ($1)"
+    },
+    {
       "match": "^(\\d+)\\s+Modes$",
       "replace": "$1 modos"
     },
@@ -1820,4 +1836,4 @@
       "replace": "Bienvenido de nuevo, $1"
     }
   ]
-}
+  }
